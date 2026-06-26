@@ -82,7 +82,7 @@ export function Hero() {
             Nexara 4 · Now in general availability
           </div>
 
-          <h1 className="display anim-enter-2 mt-6 text-[clamp(40px,7vw,84px)]">
+          <h1 className="display anim-enter-2 mt-6 text-[clamp(32px,7vw,84px)]">
             <span className="text-gradient">Data automation,</span>
             <br />
             <span className="text-gradient-accent">reimagined by AI.</span>
@@ -107,7 +107,7 @@ export function Hero() {
             </a>
           </div>
 
-          <dl className="anim-enter-5 mt-12 grid grid-cols-3 max-w-md gap-6">
+          <dl className="anim-enter-5 mt-12 grid grid-cols-3 max-w-md gap-4 sm:gap-6">
             {[
               ["12.4×", "Faster pipelines"],
               ["99.99%", "SLA uptime"],
@@ -123,52 +123,54 @@ export function Hero() {
 
         {/* 3D Scene */}
         <div
-          className="relative h-[520px] anim-enter-3"
+          className="relative h-[320px] sm:h-[420px] md:h-[520px] anim-enter-3"
           style={{
             perspective: 1200,
             transformStyle: "preserve-3d",
           }}
         >
-          <div
-            className="absolute inset-0 flex items-center justify-center"
-            style={{
-              transform: "translate3d(var(--px,0), var(--py,0), 0) rotateX(var(--rx,0)) rotateY(var(--ry,0))",
-              transition: "transform 220ms cubic-bezier(0.22,1,0.36,1)",
-              transformStyle: "preserve-3d",
-            }}
-          >
-            {/* Rings */}
-            <div className="orb-ring" style={{ width: 480, height: 480, animationDuration: "30s" }} />
-            <div className="orb-ring" style={{ width: 400, height: 400, animationDuration: "22s", animationDirection: "reverse" }} />
-
-            {/* Main orb */}
-            <div className="orb" />
-
-            {/* Orbiting glass spheres */}
-            <div className="absolute" style={{ animation: "spin-slow 18s linear infinite" }}>
-              <div className="sphere" style={{ ["--r" as any]: "220px", width: 56, height: 56, transform: "translateX(220px)" }} />
-            </div>
-            <div className="absolute" style={{ animation: "spin-slow 26s linear infinite reverse" }}>
-              <div className="sphere" style={{ width: 38, height: 38, transform: "translate(-180px, 80px)" }} />
-            </div>
-            <div className="absolute" style={{ animation: "spin-slow 22s linear infinite" }}>
-              <div className="sphere" style={{ width: 72, height: 72, transform: "translate(170px, -150px)" }} />
-            </div>
-
-            {/* Floating glass cards */}
+          <div className="hero-scale-wrapper absolute inset-0">
             <div
-              className="absolute glass-strong px-3 py-2 text-[11px] float-med"
-              style={{ top: "8%", left: "0%", borderRadius: 12 }}
+              className="absolute inset-0 flex items-center justify-center"
+              style={{
+                transform: "translate3d(var(--px,0), var(--py,0), 0) rotateX(var(--rx,0)) rotateY(var(--ry,0))",
+                transition: "transform 220ms cubic-bezier(0.22,1,0.36,1)",
+                transformStyle: "preserve-3d",
+              }}
             >
-              <div style={{ color: "var(--text-mute)" }}>Throughput</div>
-              <div className="display text-base text-gradient-accent">1.2M ops/s</div>
-            </div>
-            <div
-              className="absolute glass-strong px-3 py-2 text-[11px] float-slow"
-              style={{ bottom: "10%", right: "0%", borderRadius: 12, animationDelay: "-2s" }}
-            >
-              <div style={{ color: "var(--text-mute)" }}>Model</div>
-              <div className="display text-base">nexara-core-v4</div>
+              {/* Rings */}
+              <div className="orb-ring" style={{ width: 480, height: 480, animationDuration: "30s" }} />
+              <div className="orb-ring" style={{ width: 400, height: 400, animationDuration: "22s", animationDirection: "reverse" }} />
+
+              {/* Main orb */}
+              <div className="orb" />
+
+              {/* Orbiting glass spheres */}
+              <div className="absolute" style={{ animation: "spin-slow 18s linear infinite" }}>
+                <div className="sphere" style={{ ["--r" as any]: "220px", width: 56, height: 56, transform: "translateX(220px)" }} />
+              </div>
+              <div className="absolute" style={{ animation: "spin-slow 26s linear infinite reverse" }}>
+                <div className="sphere" style={{ width: 38, height: 38, transform: "translate(-180px, 80px)" }} />
+              </div>
+              <div className="absolute" style={{ animation: "spin-slow 22s linear infinite" }}>
+                <div className="sphere" style={{ width: 72, height: 72, transform: "translate(170px, -150px)" }} />
+              </div>
+
+              {/* Floating glass cards */}
+              <div
+                className="absolute glass-strong px-3 py-2 text-[11px] float-med"
+                style={{ top: "8%", left: "0%", borderRadius: 12 }}
+              >
+                <div style={{ color: "var(--text-mute)" }}>Throughput</div>
+                <div className="display text-base text-gradient-accent">1.2M ops/s</div>
+              </div>
+              <div
+                className="absolute glass-strong px-3 py-2 text-[11px] float-slow"
+                style={{ bottom: "10%", right: "0%", borderRadius: 12, animationDelay: "-2s" }}
+              >
+                <div style={{ color: "var(--text-mute)" }}>Model</div>
+                <div className="display text-base">nexara-core-v4</div>
+              </div>
             </div>
           </div>
         </div>

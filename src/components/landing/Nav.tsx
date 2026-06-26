@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "#features", label: "Features" },
@@ -59,10 +60,10 @@ export function Nav() {
 
         <button
           aria-label="Menu"
-          className="md:hidden btn btn-ghost h-9 w-9 p-0"
+          className="md:hidden btn btn-ghost h-9 w-9 p-0 flex items-center justify-center"
           onClick={() => setOpen((v) => !v)}
         >
-          <span className="block w-4 h-px bg-current" />
+          {open ? <X size={18} /> : <Menu size={18} />}
         </button>
       </nav>
 

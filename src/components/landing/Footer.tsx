@@ -7,10 +7,10 @@ const cols = [
 
 export function Footer() {
   return (
-    <footer className="relative pt-20 pb-10 border-t" style={{ borderColor: "var(--hairline)" }}>
+    <footer className="relative pt-12 md:pt-20 pb-10 border-t" style={{ borderColor: "var(--hairline)" }}>
       <div className="mx-auto max-w-7xl px-6">
-        <div className="grid lg:grid-cols-[1.4fr_repeat(4,1fr)] gap-10">
-          <div>
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-[1.4fr_repeat(4,1fr)] gap-10">
+          <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <div className="flex items-center gap-2">
               <span
                 aria-hidden

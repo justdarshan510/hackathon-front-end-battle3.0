@@ -1,6 +1,6 @@
 export function CTA() {
   return (
-    <section id="cta" className="relative py-28">
+    <section id="cta" className="relative py-16 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
         <div
           className="relative overflow-hidden rounded-[28px] px-8 py-20 md:py-28 text-center"

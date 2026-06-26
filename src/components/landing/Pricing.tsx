@@ -17,7 +17,7 @@ export function Pricing() {
   const [currency, setCurrency] = useState<Currency>("USD");
 
   return (
-    <section id="pricing" className="relative py-32">
+    <section id="pricing" className="relative py-20 md:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
           eyebrow="Pricing"

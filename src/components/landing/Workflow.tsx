@@ -9,7 +9,7 @@ const steps = [
 
 export function Workflow() {
   return (
-    <section id="workflow" className="relative py-32">
+    <section id="workflow" className="relative py-20 md:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
           eyebrow="Workflow"
@@ -27,7 +27,7 @@ export function Workflow() {
             }}
           />
           {steps.map((s) => (
-            <div key={s.n} className="relative">
+            <div key={s.n} className="relative text-center md:text-left flex flex-col items-center md:items-start">
               <div
                 className="relative z-10 w-14 h-14 grid place-items-center rounded-2xl mb-5 mx-auto md:mx-0"
                 style={{

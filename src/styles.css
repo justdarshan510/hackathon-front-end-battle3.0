@@ -253,6 +253,32 @@ body {
 .float-med  { animation: float-y 6s ease-in-out infinite; }
 
 /* ---------- Hero 3D orb ---------- */
+.hero-scale-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  transform: scale(0.65);
+  transform-origin: center;
+  transition: transform 300ms var(--ease);
+}
+@media (min-width: 480px) {
+  .hero-scale-wrapper {
+    transform: scale(0.78);
+  }
+}
+@media (min-width: 768px) {
+  .hero-scale-wrapper {
+    transform: scale(0.9);
+  }
+}
+@media (min-width: 1024px) {
+  .hero-scale-wrapper {
+    transform: scale(1);
+  }
+}
+
 .orb {
   position: relative;
   width: 360px; height: 360px;

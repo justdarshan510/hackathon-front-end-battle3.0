@@ -122,7 +122,7 @@ function NodesGrid() {
 
 function PolicyVisual() {
   return (
-    <div className="grid grid-cols-3 gap-2 w-full text-[11px]" style={{ color: "var(--text-dim)" }}>
+    <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 w-full text-[11px]" style={{ color: "var(--text-dim)" }}>
       {["role: analyst", "region: EU", "pii: masked", "tier: gold", "scope: read", "model: gpt-x"].map((t) => (
         <div
           key={t}
@@ -215,7 +215,7 @@ export function BentoGrid() {
   const [activeId, setActiveId] = useState<string>(items[0].id);
 
   return (
-    <section id="platform" className="relative py-32">
+    <section id="platform" className="relative py-20 md:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
           eyebrow="The Platform"
